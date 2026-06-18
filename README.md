@@ -89,7 +89,6 @@ A plataforma possuía uma interface voltada à busca e contratação de serviço
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/b0c0fe72-d8a9-4761-809d-118aea034971" />
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/8521956e-5416-403d-9ca4-d869c3effc80" />
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/10a953ec-5561-4452-a361-45020c3caab8" />
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/6463cfa6-e62e-4418-ab06-0c9eab7cac0a" />
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/df8c1a4f-bcdc-481e-9021-265dcfa93c1b" />
 
 
